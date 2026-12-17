@@ -104,3 +104,5 @@ export const adoptAnimalMessage = (name) =>
 
 export const sponsorAnimalMessage = (name) =>
   `Hello Aashray, I would like to sponsor ${name}. Could you please share how it works?`;
+
+export const fosterAnimalMessage = (name) => `Hello, I would like to foster ${name}. Please share the details.`;
