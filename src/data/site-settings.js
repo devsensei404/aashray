@@ -42,6 +42,28 @@ export const otherForms = [
     note: 'This form asks for ID and a photo.',
     url: 'https://docs.google.com/forms/d/e/1FAIpQLScu2fJ8p0OBWZlPp3vUEK8FKBHQWIZRbJdqawXLuf7AzzuOsQ/viewform',
   },
-  { title: 'Pet treatment', description: '', note: '', url: '' },
-  { title: 'Pet surrender', description: '', note: '', url: '' },
+    {
+    title: 'Pet adoption',
+    description: 'Share your details before adopting a pet from Aashray.',
+    note: '',
+    url: 'https://docs.google.com/forms/d/e/1FAIpQLSeAflLsOOkHrUh7xb1a_dRZkA3vUeEO5fZDL0Dk9j7m8L_atA/viewform',
+  },
+  {
+    title: 'Patient admission',
+    description: 'Request shelter admission for a dog or cat in distress. Each case is reviewed by urgency and available space.',
+    note: 'This form asks for ID and a photo of the animal.',
+    url: 'https://form.svhrt.com/69c384f4dbd6ffb830a8a3e7',
+  },
+  {
+    title: 'Medical or surgical treatment authorisation',
+    description: 'Give consent for our veterinarians to treat or operate on your pet.',
+    note: '',
+    url: 'https://docs.google.com/forms/d/e/1FAIpQLSf0geVSDOAViaivkT3uogyi9uW5mSLLB1TkggyXqGIMwleZIA/viewform',
+  },
+  {
+    title: 'Pet surrender',
+    description: 'For pet parents who can no longer care for their pet. Surrender is completed in person at the shelter.',
+    note: 'This form asks for ID proof.',
+    url: 'https://docs.google.com/forms/d/e/1FAIpQLSeuLNHSV_UWri_lIOq7J6qz9LythVWIF4iUVvR-WVFnMjk4Fw/viewform',
+  },
 ];
