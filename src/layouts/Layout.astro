@@ -1,6 +1,7 @@
 ---
 import '@fontsource/instrument-serif';
 import '@fontsource-variable/hanken-grotesk';
+import '@fontsource-variable/playfair-display';
 import '../styles/global.css';
 import { siteName, socials, email, developer, waLink, messages } from '../data/contact.js';
 
@@ -9,10 +10,10 @@ const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : nu
 const path = Astro.url.pathname.replace(/\/$/, '');
 
 const nav = [
-  { href: '/our-work', label: 'Our work' },
   { href: '/adopt', label: 'Adopt & foster' },
   { href: '/volunteer', label: 'Volunteer' },
   { href: '/donate', label: 'Donate' },
+  { href: '/forms', label: 'Forms' },
   { href: '/contact', label: 'Contact' },
 ];
 
@@ -44,7 +45,7 @@ const social = [
       <div class="wrap bar">
         <a class="brand" href="/" aria-label={`${siteName}, home`}>
           <img src="/logo-mark.png" alt="" width="62" height="40" />
-          <span>{siteName}</span>
+          <span class="brand-name">{siteName}</span>
         </a>
 
         <nav class="nav-desktop" aria-label="Main">
@@ -132,7 +133,7 @@ const social = [
         </ul>
       </div>
       <div class="wrap meta">
-        <p class="copy">© {new Date().getFullYear()} {siteName}</p>
+        <p class="copy">© {new Date().getFullYear()} <span class="brand-name">{siteName}</span></p>
         <p class="credit">
           Developed with
           <span role="img" aria-label="love">
@@ -188,6 +189,7 @@ const social = [
     letter-spacing: -0.01em;
     text-decoration: none;
   }
+  .brand .brand-name { font-size: clamp(1.05rem, 4.6vw, 1.4rem); letter-spacing: 0; }
   .brand img { height: 2.5rem; width: auto; max-width: none; flex: none; }
 
   /* Desktop menu (shown from 960px) */

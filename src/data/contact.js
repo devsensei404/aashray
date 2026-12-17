@@ -61,11 +61,11 @@ export const shelters = [
     mapsUrl: 'https://maps.app.goo.gl/FWgq4hymx2HP9XQWA',
     recommended: true,
   },
-  {
+    {
     id: 'second',
-    name: 'Our second shelter',
-    address: '', // pending
-    mapsUrl: '', // pending
+    name: 'B Zone shelter',
+    address: 'William Carry Ave, Jagadish Chandra Bose Road, B-Zone, Durgapur 713205, West Bengal, India',
+    mapsUrl: 'https://maps.app.goo.gl/X3e3hW58oQBKaL5J6',
     recommended: false,
   },
 ];
